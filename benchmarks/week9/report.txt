@@ -1,0 +1,4 @@
+packet_bits=12000
+healthy_mean_throughput=1.806584
+conservative_mean_throughput=1.551886
+aggressive_mean_throughput=1.255838
